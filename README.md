@@ -64,7 +64,7 @@ This repository is a public showcase only. The source code is private.
 
 ## Contact
 
-Built and maintained by **Kareem Ezz Eldin** ([@Kareem569-coder](https://github.com/Kareem569-coder)).
+Built and maintained by **Kareem Ezz Eldin** ([@EngKareemEzzEldine](https://github.com/EngKareemEzzEldine)).
 
 Captainy is a product of **MASRIA** for software solutions — [masria-tech.vercel.app](https://masria-tech.vercel.app).
 
